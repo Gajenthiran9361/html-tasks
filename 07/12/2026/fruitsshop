@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>lakshmi fruits shop</title>
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.9/js/bootstrap.min.js" integrity="sha512-e4zOZ7FnTZI7kJRWkYI2JKl3+U1FbaFBGa6dOOO6uzKg78sRp48AqLVMpOPjezjoSn4M8RsrbBAvQclR3x7riA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+</head>
+<body bgcolor="white">
+<ul class="nav">
+  <li class="nav-item">
+    <a class="nav-link active" aria-current="page" href="#">Active</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="#">Link</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="#">Link</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+  </li>
+</ul>
+    <center><h1>fruits shop</h1></center>
+    <hr>
+    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Eaque a vel veniam perspiciatis ipsa perferendis libero accusamus deleniti quia! Maiores doloribus laborum dignissimos, modi eum iusto dolorum accusantium molestiae delectus veniam, magni facere laboriosam ipsum amet non? Rem qui sint delectus voluptatem quas quos a. Voluptates eum quod vel sit illo. Corrupti ea laudantium excepturi quo placeat sapiente dolore facere ullam repellendus vitae? Eligendi reprehenderit numquam iusto, commodi alias ad omnis ipsam, natus provident cum neque sequi enim exercitationem? Dignissimos, veniam. Ipsam minima quibusdam, aut quod numquam ducimus enim omnis aliquam a quae dignissimos, dicta tempora suscipit nulla libero doloremque.</p>
+    <center><img src="./istockphoto-995518546-612x612.jpg" alt="fruits"></center>
+    <center><a href="https://salempazhamuthirnilaiyam.com/"><h1>purchase</h1></a></center>
+   <center><h3>fresh fruits available |fast delivery| No return</h3></center>
+   <hr>
+   <center>
+   <h1>contact</h1>
+   <h2>9361594941|gajibubbly@gmail.com</h2>
+   <p>attayampatty,thirchengodumainroad,salem-637501</p>
+   </center>
+</body>
+</html>
